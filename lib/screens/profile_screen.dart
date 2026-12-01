@@ -164,23 +164,6 @@ class ProfileScreen extends StatelessWidget {
               borderRadius: BorderRadius.circular(12),
               border: Border.all(color: const Color(0xFF262040)),
             ),
-            child: Column(
-              children: [
-                ListTile(
-                  leading: const Icon(Icons.help_outline_rounded, color: Color(0xFF94A3B8), size: 20),
-                  title: const Text('Bantuan & FAQ', style: TextStyle(color: Colors.white, fontSize: 13)),
-                  trailing: const Icon(Icons.chevron_right_rounded, color: Color(0xFF64748B)),
-                  onTap: () {},
-                ),
-                const Divider(color: Color(0xFF262040), height: 1),
-                ListTile(
-                  leading: const Icon(Icons.privacy_tip_outlined, color: Color(0xFF94A3B8), size: 20),
-                  title: const Text('Kebijakan Privasi', style: TextStyle(color: Colors.white, fontSize: 13)),
-                  trailing: const Icon(Icons.chevron_right_rounded, color: Color(0xFF64748B)),
-                  onTap: () {},
-                ),
-              ],
-            ),
           ),
           const SizedBox(height: 28),
 
