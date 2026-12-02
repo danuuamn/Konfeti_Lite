@@ -8,12 +8,6 @@ import '../models/event_model.dart';
 import 'event_detail_screen.dart';
 
 class HomeScreen extends StatelessWidget {
-  // static const List<Color> _cardColors = [
-  //   Color(0xFF2A1B4D),
-  //   Color(0xFF0F3D2E), 
-  //   Color(0xFF4A1D2B), 
-  //   Color(0xFF12315C), 
-  // ];
   const HomeScreen({super.key});
 
   @override
@@ -248,11 +242,6 @@ class HomeScreen extends StatelessWidget {
                 itemBuilder: (context, index) {
                   final event = events[index];
                   final distance = eventCtrl.getDistanceToEvent(event);
-                  
-                  // return _buildConcertCard(
-                  //   context, event, distance,
-                  //   _cardColors[event.id % _cardColors.length],
-                  // );
                   return _buildConcertCard(context, event, distance);
                 },
               );
@@ -264,11 +253,9 @@ class HomeScreen extends StatelessWidget {
     );
   }
 
-  // Widget _buildConcertCard(BuildContext context, EventModel event, String? distance, Color cardColor) {
   Widget _buildConcertCard(BuildContext context, EventModel event, String? distance) {
     return Container(
       decoration: BoxDecoration(
-        // color: cardColor,
         color: const Color(0xFF161326),
         borderRadius: BorderRadius.circular(16),
         border: Border.all(color: const Color(0xFF262040)),
@@ -286,7 +273,6 @@ class HomeScreen extends StatelessWidget {
                   child: DecoratedBox(
                     decoration: BoxDecoration(
                       gradient: LinearGradient(
-                        // colors: [Colors.transparent, cardColor.withOpacity(0.9)],
                         colors: [Colors.transparent, const Color(0xFF161326).withOpacity(0.9)],
                         begin: Alignment.topCenter,
                         end: Alignment.bottomCenter,
